@@ -1,0 +1,6 @@
+title: "Transformers Cheat Sheet: Hugging Face transformers, datasets, Hub, pipelines, PEFT and TRL Snippets (v5)"
+description: "Transformers cheat sheet for the Hugging Face ecosystem (v5): pipelines, tokenizers, chat templates, generate, Trainer, bitsandbytes 4-bit, hf CLI and Hub API, datasets, PEFT LoRA/QLoRA, TRL SFT/DPO/GRPO, accelerate, sentence-transformers, diffusers and a v4 to v5 migration table."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
